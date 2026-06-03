@@ -169,7 +169,7 @@ export default function InteractivePortfolio() {
   const [parsedData, setParsedData] = useState(defaultData);
   const [error, setError] = useState(false);
 
-  const handleEditorChange = (e) => {
+  const handleEditorChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
     const input = e.target.value;
     setJsonData(input);
     try {
