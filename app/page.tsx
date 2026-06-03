@@ -181,7 +181,7 @@ export default function InteractivePortfolio() {
     }
   };
 
-  const themeColors = {
+  const themeColors: Record<string, string> = {
     blue: "bg-blue-900 text-blue-50 border-blue-500",
     green: "bg-emerald-900 text-emerald-50 border-emerald-500",
     slate: "bg-slate-900 text-slate-50 border-slate-500",
