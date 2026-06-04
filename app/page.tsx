@@ -39,7 +39,7 @@ function VibeCoderStart() {
         className="z-10 text-center"
       >
         <h1 className="text-6xl md:text-8xl font-black uppercase tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-emerald-300 to-purple-400 filter drop-shadow-[0_0_20px_rgba(6,182,212,1)] opacity-95">
-          THE VIBE CODER
+          THE CODER
         </h1>
         <p className="text-sm font-mono text-cyan-200 mt-4 opacity-70">
           *Nihal Sharma // AI/Software Engineer // Full-Stack & Cloud Architecture*
