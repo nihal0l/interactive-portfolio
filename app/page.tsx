@@ -24,7 +24,7 @@ function VibeCoderStart() {
           <span className="text-[120px] filter drop-shadow-[0_0_15px_rgba(6,182,212,1)] opacity-90">
             👾
           </span>
-          <div className="absolute top-2 -right-12 px-3 py-1 bg-green-500/20 text-green-300 font-mono text-xs rounded border border-green-500/30 shadow-[0_0_15px_rgba(74,222,128,0.5)]">Google Cloud Platform</div>
+          <div className="absolute top-2 -right-12 px-3 py-1 bg-green-500/20 text-green-300 font-mono text-xs rounded border border-green-500/30 shadow-[0_0_15px_rgba(74,222,128,0.5)]">SQL/GCP</div>
           <div className="absolute top-1/2 left-[-110px] transform -translate-y-1/2 px-3 py-1 bg-blue-500/20 text-blue-300 font-mono text-xs rounded border border-blue-500/30 shadow-[0_0_15px_rgba(59,130,246,0.5)]">C#/.NET</div>
           <div className="absolute bottom-2 -right-8 px-3 py-1 bg-purple-500/20 text-purple-300 font-mono text-xs rounded border border-purple-500/30 shadow-[0_0_15px_rgba(168,85,247,0.5)]">React/Next.js</div>
           <div className="absolute bottom-[-60px] left-[-30px] px-3 py-1 bg-cyan-500/20 text-cyan-300 font-mono text-xs rounded border border-cyan-500/30 shadow-[0_0_15px_rgba(6,182,212,0.5)]">Python/Javascript</div>
@@ -82,7 +82,7 @@ export default function InteractivePortfolio() {
       email: "sharmanihal171@gmail.com",
       links: "github.com/nihal0l | linkedin.com/in/nihal-sharma-2a493517b"
     },
-    summary: "Dynamic software engineer with a strong foundation in coding, debugging, and software design, specializing in C#, Python, and SQL. Expertise in managing complex data operations and migrating workflows to scalable cloud environments such as GCP and AWS ensures seamless integration and enhanced performance. Proven ability to collaborate effectively within teams to deliver high-quality software solutions that adapt to evolving project requirements. Recognized for strong problem-solving skills, effective communication, and a results-driven approach that fosters a reliable and adaptable work environment.",
+    summary: "Dynamic software engineer with a strong foundation in designing, building, debugging, and maintaining production applications. Specializing in C#, Python, and SQL. Expertise in managing complex data operations and migrating workflows to scalable cloud environments such as GCP and AWS ensures seamless integration and enhanced performance. Proven ability to collaborate effectively within teams to deliver high-quality software solutions that adapt to evolving project requirements. Recognized for strong problem-solving skills, effective communication, and a results-driven approach that fosters a reliable and adaptable work environment.",
     education: [
       {
         degree: "Master of Science, Business Analytics and AI",
@@ -162,7 +162,7 @@ export default function InteractivePortfolio() {
         description: "Extracted company email data to provide insights"
       }
     ],
-    skills: ["C/C#", ".NET", "Python", "R", "SQL", "GCP", "AWS", "LLMs/ RAG/ API", "Git/GitHub", "Azure DevOps", "HTML/Java/CSS", "Microsoft Excel"]
+    skills: ["C/C#", ".NET", "Python", "R", "SQL", "GCP", "AWS", "LLMs/ RAG/ API", "Git/GitHub", "Azure DevOps", "HTML/Java/CSS", "React", "Microsoft Excel"]
   };
 
   const [jsonData, setJsonData] = useState(JSON.stringify(defaultData, null, 2));
